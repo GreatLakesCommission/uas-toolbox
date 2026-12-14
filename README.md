@@ -29,7 +29,7 @@ The accompanying user manual provides software requirements, installation instru
 
 Users are encouraged to review the manual before running the tools for the first time.
 
-##Repository contents
+## Repository contents
 
 * **toolbox/** — ArcGIS Pro toolbox and supporting files.
 
@@ -37,22 +37,10 @@ Users are encouraged to review the manual before running the tools for the first
 
 * **sample_data/** — Sample imagery, reference training data, and example outputs for exploring and testing the toolbox.
 
-In the sample_data folder there are three sample images included to be used for beta testing with the toolbox. 
-#### 1) Cuyahoga River - Ironhorse Saloon, OH - 8/30/2024
-  - Imagery Type: RGB
-  - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
-  - Target Species: Carolina Fanwort
-  - Spatial Resolution:
-#### 3) Dodge #4 Park, MI - 9-/12/2024
-  - Imagery Type: RGB
-  - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
-  - Target Species: Starry Stonewort
-  - Spatial Resolution:
-#### 4) Pam & Tommy's Small Pond, OH 2/29/2024
-  - Imagery Type: Multispectral (MS)
-  - Band Order: 1- Red, 2- Green, 3- Red-edge, 4- Near-infrared
-  - Target Species: Yellow Floating Heart
-  - Spatial Resolution:
+## Sample data
+Three sample datasets collected for this project by the Michigan Tech Research Institute (MTRI) are provided to support beta testing, including two RGB datasets and one multispectral dataset. One dataset includes a complete set of example intermediate and final outputs to illustrate the classification workflow. The additional datasets provide opportunities to practice applying the workflow to different imagery and site conditions.
+
+See the sample data README for dataset descriptions, imagery characteristics, and attribution information.
 
 ## Dependencies
 
