@@ -23,8 +23,7 @@ In the ______ folder there are three sample images included to be used for beta 
 
 ## Dependencies
 
-* Describe any prerequisites, libraries, OS version, etc., needed before installing program.
-* ex. Windows 10
+* To ensure the toolbox runs smoothly make sure you update to ArcGIS Pro 3.8 to avoid tool failures.
 
 ## Installing
 
