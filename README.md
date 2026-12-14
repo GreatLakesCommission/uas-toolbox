@@ -23,12 +23,12 @@ In the ______ folder there are three sample images included to be used for beta 
   - Target Species: Yellow Floating Heart
   - Spatial Resolution:
 
-### Dependencies
+## Dependencies
 
 * Describe any prerequisites, libraries, OS version, etc., needed before installing program.
 * ex. Windows 10
 
-### Installing
+## Installing
 
 * How/where to download your program
 * Any modifications needed to be made to files/folders
