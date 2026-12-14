@@ -1,7 +1,7 @@
 # UAS Monitoring - AIS Image Classification Toolbox
 An ArcGIS Pro toolbox for detecting and mapping aquatic invasive species using high-resolution UAS imagery, including tools for image preprocessing, object-based image classification, and accuracy assessment. Developed by the Great Lakes Commission (GLC).
 
-###Development status: Beta release (December 2026)
+### Development status: Beta release (December 2026)
 This version is being made available to project partners and invited testers for evaluation and feedback prior to public release. Tools, documentation, and recommended workflows may be revised in response to beta testing.
 
 ## About the Project
@@ -43,11 +43,27 @@ Three sample datasets collected for this project by the Michigan Tech Research I
 See the sample data README for dataset descriptions, imagery characteristics, and attribution information.
 
 ## Dependencies
-
 * To ensure the toolbox runs smoothly make sure you are running all tools on the most up to date version of ArcGIS Pro 3.8.1.
 
 ## Toolbox Installation and Manual
-
 * Follow the toolbox manual included in the folder for instructions on how to download and install the toolbox to your ArcGIS Pro project. Information on all the tools is included in the manual and steps are outlined to walk users through each step of the process.
 
+## Beta testing and feedback
+We welcome feedback on all aspects of the toolbox, including:
+* Software compatibility and installation
+* Tool functionality, errors, and processing performance
+* Clarity of tool parameters and appropriateness of default values
+* Usability of the overall classification workflow
+* Quality and interpretability of classification outputs
+* Clarity and completeness of the user manual
+* Performance with imagery from different sensors, sites, and vegetation types.
+
+When reporting an issue, please include the ArcGIS Pro version, tool name, relevant input data characteristics and parameter settings, and any associated error messages, where applicable.
+
+Feedback may be provided directly to the GLC project team.
+
+## Acknowledgments
+This toolbox was developed by the Great Lakes Commission with input from the project's steering committee and technical working group. Sample UAS imagery and associated reference training data were provided by the Michigan Tech Research Institute.
+
+This project is supported by funding from the U.S. Fish and Wildlife Service through the Great Lakes Restoration Initiative's Aquatic Invasive Species Interjurisdictional Grants program.
 ```
