@@ -13,3 +13,11 @@
   - Band Order: 1- Red, 2- Green, 3- Red-edge, 4- Near-infrared
   - Target Species: Yellow Floating Heart
   - Spatial Resolution:
+
+## Data attribution and use
+
+Sample UAS imagery and associated reference training data were collected and developed by the Michigan Tech Research Institute (MTRI), Michigan Technological University, in support of the project *Establishing knowledge gaps, best practices, and standard tools for invasive plant monitoring via UAS*.
+
+This project was funded by the U.S. Fish and Wildlife Service through the Great Lakes Restoration Initiative (Award F23AP03374).
+
+These datasets are provided for demonstration, testing, and evaluation of the UAS Monitoring - AIS Image Classification Toolbox. Licensing terms for broader reuse will be provided with the public release.
