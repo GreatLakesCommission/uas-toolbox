@@ -5,6 +5,7 @@
   - Spatial Resolution: 0.012857m
 <img src="previews/CuyahogaR_south_RGB_Preview.jpg" alt="RGB Orthomosaic Preview" width="500">
 ----------------------------------------------------------------------------------------------
+
 #### 3) Dodge #4 Park, MI - 9-/12/2024
   - Imagery Type: RGB
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
@@ -12,6 +13,7 @@
   - Spatial Resolution: 0.009142m
 <img src="previews/Dodge4EastCassLake_RGB_Preview.jpg" alt="RGB Orthomosaic Preview" width="700">
 -------------------------------------------------------------------------------------------------
+
 #### 4) Pam & Tommy's Small Pond, OH 2/29/2024
   - Imagery Type: Multispectral (MS)
   - Band Order: 1- Red, 2- Green, 3- Red-edge, 4- Near-infrared
