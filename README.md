@@ -11,9 +11,33 @@ This toolbox was developed as part of a 2024-2026 regional collaborative project
 
 The toolbox is intended to reduce the learning curve associated with image classification by providing a structured workflow, step-by-step documentation, and recommended parameter values where appropriate.
 
-## Getting Started
+## Toolbox Overview
+The toolbox implements a supervised, object-based image classification workflow in which imagery is divided into segments with similar image characteristics. User-provided training data are used to develop a Random Forest model and assign segments to vegetation or other land cover classes.
 
-In the ______ folder there are three sample images included to be used for beta testing with the toolbox. 
+The toolbox supports both RGB and multispectral orthomosaic imagery and includes tools for:
+
+* Preprocessing: Preparing imagery, calculating spectral indices, performing image segmentation, calculating texture metrics, and generating segment-level classification predictors.
+
+* Classification: Defining training classes, evaluating class separability, and performing supervised image classification.
+
+* Post-processing: Evaluating classification accuracy using independent test data.
+
+Although developed primarily for aquatic invasive plant monitoring, the workflow may also be useful for other applications involving classification of high-resolution UAS imagery.
+
+## Getting Started
+The accompanying user manual provides software requirements, installation instructions, guidance on preparing input data, detailed descriptions of individual tools and their parameters, and recommendations for implementing the classification workflow.
+
+Users are encouraged to review the manual before running the tools for the first time.
+
+##Repository contents
+
+* **toolbox/** — ArcGIS Pro toolbox and supporting files.
+
+* **documentation/** — Toolbox user manual.
+
+* **sample_data/** — Sample imagery, reference training data, and example outputs for exploring and testing the toolbox.
+
+In the sample_data folder there are three sample images included to be used for beta testing with the toolbox. 
 #### 1) Cuyahoga River - Ironhorse Saloon, OH - 8/30/2024
   - Imagery Type: RGB
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
