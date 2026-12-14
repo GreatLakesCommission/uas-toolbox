@@ -1,6 +1,15 @@
 # UAS Monitoring - AIS Image Classification Toolbox
-An ArcGIS Pro toolbox for detecting and mapping aquatic invasive species using high-resolution UAS imagery, including tools for image preprocessing, object-based image classification, and accuracy assessment. Developed by the Great Lakes Commission.
+An ArcGIS Pro toolbox for detecting and mapping aquatic invasive species using high-resolution UAS imagery, including tools for image preprocessing, object-based image classification, and accuracy assessment. Developed by the Great Lakes Commission (GLC).
 
+###Development status: Beta release (December 2026)
+This version is being made available to project partners and invited testers for evaluation and feedback prior to public release. Tools, documentation, and recommended workflows may be revised in response to beta testing.
+
+## About the Project
+Unmanned aerial systems (UAS), or drones, offer opportunities to monitor aquatic invasive plants more quickly, safely and over larger areas, including in areas that are difficult to access on foot or by boat. However, the technical expertise and specialized software often required to analyze UAS imagery can present barriers to their effective use by natural resource managers.
+
+This toolbox was developed as part of a 2024-2026 regional collaborative project, *Establishing knowledge gaps, best practices, and standard tools for invasive plant monitoring via UAS*. The project aims to improve understanding of the capabilities and limitations of UAS for AIS surveillance, develop best practices for imagery collection and analysis, and provide accessible tools for generating classified maps of vegetation cover.
+
+The toolbox is intended to reduce the learning curve associated with image classification by providing a structured workflow, step-by-step documentation, and recommended parameter values where appropriate.
 
 ## Getting Started
 
