@@ -1,4 +1,4 @@
-![RGB Orthomosaic Preview](sample_data/previews/PTSmallPond_MS_Preview.jpg)
+![RGB Orthomosaic Preview](previews/PTSmallPond_MS_Preview.jpg)
 #### 1) Cuyahoga River - Ironhorse Saloon, OH - 8/30/2024
   - Imagery Type: RGB
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
