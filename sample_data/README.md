@@ -2,7 +2,7 @@
   - Imagery Type: RGB
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
   - Target Species: Carolina Fanwort
-  - Spatial Resolution: 
+  - Spatial Resolution: 0.012857m
 #### 3) Dodge #4 Park, MI - 9-/12/2024
   - Imagery Type: RGB
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
