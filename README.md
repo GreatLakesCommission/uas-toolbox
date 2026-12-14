@@ -23,10 +23,10 @@ In the ______ folder there are three sample images included to be used for beta 
 
 ## Dependencies
 
-* To ensure the toolbox runs smoothly make sure you update to ArcGIS Pro 3.8 to avoid tool failures.
+* To ensure the toolbox runs smoothly make sure you are running all tools on the most up to date version of ArcGIS Pro 3.8.1.
 
 ## Toolbox Installation and Manual
 
-* Follow the toolbox manual included in the folder for instructions on how to download and install the toolbox to your ArcGIS Pro project. 
+* Follow the toolbox manual included in the folder for instructions on how to download and install the toolbox to your ArcGIS Pro project. Information on all the tools is included in the manual and steps are outlined to walk users through each step of the process.
 
 ```
