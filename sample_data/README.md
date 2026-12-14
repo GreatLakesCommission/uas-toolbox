@@ -10,13 +10,14 @@
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
   - Target Species: Starry Stonewort
   - Spatial Resolution: 0.009142m
-  - ![RGB Orthomosaic Preview](PTSmallPond_MS_Preview.jpg)
+  - ![RGB Orthomosaic Preview](previews/Dodge4EastCassLake_RGB_Preview.jpg)
 
 #### 4) Pam & Tommy's Small Pond, OH 2/29/2024
   - Imagery Type: Multispectral (MS)
   - Band Order: 1- Red, 2- Green, 3- Red-edge, 4- Near-infrared
   - Target Species: Yellow Floating Heart
   - Spatial Resolution: 0.051024m
+  -  ![RGB Orthomosaic Preview](previews/PTSmallPond_MS_Preview.jpg)
 
 ## Data attribution and use
 
