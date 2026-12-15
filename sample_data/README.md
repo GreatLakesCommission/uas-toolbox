@@ -3,7 +3,7 @@
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
   - Target Species: Carolina Fanwort
   - Spatial Resolution: 0.012857m
-  - **Data Link**
+  - [**Data Link**](https://github.com/GreatLakesCommission/uas-toolbox/releases/tag/Cuyahoga-RGB)
 <img src="previews/CuyahogaR_south_RGB_Preview.jpg" alt="RGB Orthomosaic Preview" width="500">
 
 ## 3) Dodge #4 Park, MI - 9-/12/2024
