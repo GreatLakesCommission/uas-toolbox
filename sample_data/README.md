@@ -19,7 +19,7 @@
   - Band Order: 1- Red, 2- Green, 3- Red-edge, 4- Near-infrared
   - Target Species: Yellow Floating Heart
   - Spatial Resolution: 0.051024m
-  - **Data Link**
+  - [**Data Link**](https://github.com/GreatLakesCommission/uas-toolbox/releases/tag/P%26T-MS)
 <img src="previews/PTSmallPond_MS_Preview.jpg" alt="RGB Orthomosaic Preview" width="600">
 
 ## Data attribution and use
