@@ -11,7 +11,7 @@
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
   - Target Species: Starry Stonewort
   - Spatial Resolution: 0.009142m
-  - **Data Link**
+  - [**Data Link**](https://github.com/GreatLakesCommission/uas-toolbox/releases/tag/Dodge-RGB)
 <img src="previews/Dodge4EastCassLake_RGB_Preview.jpg" alt="RGB Orthomosaic Preview" width="700">
 
 ## 4) Pam & Tommy's Small Pond, OH 2/29/2024
