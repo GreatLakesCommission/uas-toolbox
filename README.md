@@ -25,9 +25,31 @@ The toolbox supports both RGB and multispectral orthomosaic imagery and includes
 Although developed primarily for aquatic invasive plant monitoring, the workflow may also be useful for other applications involving classification of high-resolution UAS imagery.
 
 ## Getting Started
-The accompanying user manual provides software requirements, installation instructions, guidance on preparing input data, detailed descriptions of individual tools and their parameters, and recommendations for implementing the classification workflow.
 
-Users are encouraged to review the manual before running the tools for the first time.
+### 1. Download the toolbox and user manual
+
+- [**Download the toolbox (ZIP)**](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/toolbox_beta_release.zip)
+- [**Download the user manual (PDF)**](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/Toolbox_Manual.pdf)
+
+No GitHub account is required to download these files.
+
+### 2. Install the toolbox
+
+The toolbox requires ArcGIS Pro and additional Python packages. Follow the software requirements and installation instructions in the user manual before attempting to run the tools.
+
+Extract the downloaded ZIP file to a local folder, keeping the toolbox and its supporting files together. We recommend working from a local drive rather than a cloud-synchronized folder such as OneDrive or SharePoint.
+
+### 3. Explore the sample data and worked example
+
+We recommend starting with the Dodge #4 Park RGB imagery and accompanying worked example, which provides intermediate and final outputs for the classification workflow.
+
+- [Download Dodge #4 Park sample data](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/dodge4_rgb.zip)
+- [Download Dodge #4 Park worked example outputs](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/dodge4_worked_examples.zip)
+- [Explore all sample datasets and associated metadata](sample_data/README.md)
+
+Users are also encouraged to test the toolbox with their own UAS imagery.
+
+All downloads are available on the [beta release page](https://github.com/GreatLakesCommission/uas-toolbox/releases/tag/v0.1.0-beta.1).
 
 ## Repository contents
 
@@ -41,12 +63,6 @@ Users are encouraged to review the manual before running the tools for the first
 Three sample datasets collected for this project by the Michigan Tech Research Institute (MTRI) are provided to support beta testing, including two RGB datasets and one multispectral dataset. One dataset includes a complete set of example intermediate and final outputs to illustrate the classification workflow. The additional datasets provide opportunities to practice applying the workflow to different imagery and site conditions.
 
 See the sample data README for dataset descriptions, imagery characteristics, and attribution information.
-
-## Dependencies
-* To ensure the toolbox runs smoothly make sure you are running all tools on the most up to date version of ArcGIS Pro 3.8.1.
-
-## Toolbox Installation and Manual
-* Follow the toolbox manual included in the folder for instructions on how to download and install the toolbox to your ArcGIS Pro project. Information on all the tools is included in the manual and steps are outlined to walk users through each step of the process.
 
 ## Beta testing and feedback
 We welcome feedback on all aspects of the toolbox, including:
