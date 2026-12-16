@@ -1,4 +1,5 @@
 # Dodge #4 Park Worked Example of Tool Outputs
+[**Download Link**](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/dodge4_worked_examples.zip)
 
 ## Overview
 
