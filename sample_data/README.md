@@ -10,7 +10,7 @@ To help users explore and test the functionality of the toolbox, we have provide
 
 <img src="previews/CuyahogaR_south_RGB_Preview.jpg" alt="RGB Orthomosaic Preview" width="500">
 
-## 3) Dodge #4 Park, MI - 9-/12/2024
+## 2) Dodge #4 Park, MI - 9/12/2024
   - Imagery Type: RGB
   - Band Order: 1- Red, 2- Green, 3- Blue, 4- Alpha band
   - Target Species: Starry Stonewort
@@ -18,13 +18,13 @@ To help users explore and test the functionality of the toolbox, we have provide
   - [**Download Link**](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/dodge4_rgb.zip)
 <img src="previews/Dodge4EastCassLake_RGB_Preview.jpg" alt="RGB Orthomosaic Preview" width="700">
 
-## 4) Pam & Tommy's Small Pond, OH 2/29/2024
+## 3) Pam & Tommy's Small Pond, OH 2/29/2024
   - Imagery Type: Multispectral (MS)
   - Band Order: 1- Red, 2- Green, 3- Red-edge, 4- Near-infrared
   - Target Species: Yellow Floating Heart
   - Spatial Resolution: 0.051024m
   - [**Download Link**](https://github.com/GreatLakesCommission/uas-toolbox/releases/download/v0.1.0-beta.1/ptsmallpond_ms.zip)
-<img src="previews/PTSmallPond_MS_Preview.jpg" alt="RGB Orthomosaic Preview" width="600">
+<img src="previews/PTSmallPond_MS_Preview.jpg" alt="MS Orthomosaic Preview" width="600">
 
 ## Data attribution and use
 
@@ -32,4 +32,4 @@ Sample UAS imagery and associated reference training data were collected and dev
 
 This project was funded by the U.S. Fish and Wildlife Service through the Great Lakes Restoration Initiative (Award F23AP03374).
 
-These datasets are provided for demonstration, testing, and evaluation of the UAS Monitoring - AIS Image Classification Toolbox. Licensing terms for broader reuse will be provided with the public release.
+These datasets are provided for demonstration, testing, and evaluation of the UAS Monitoring - AIS Image Classification Toolbox. Licensing terms for broader reuse will be provided with the future production release.
