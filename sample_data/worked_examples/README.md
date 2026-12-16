@@ -63,6 +63,12 @@ The provided polygon feature class also contains the map class labels and traini
 
 Segment-based texture metrics were calculated for the green spectral band (Band_2) of the clipped imagery. The optional texture raster was also generated to illustrate this output.
 
+**Inputs:**
+- Input rasters:
+  - `Dodge4_02_PP1_output_raster`
+  - `Dodge4_04_PP3_output_raster_segments`
+- Bands for texture calculation: '2: Band_2'
+
 **Outputs:**
 
 - `Dodge4_06_PP4_greenmetrics` — Table containing segment-level texture statistics for the green band.
@@ -74,7 +80,8 @@ Spectral, band index, and texture information was combined into a single table o
 
 **Inputs:**
 
-- Input rasters:
+- Segment raster: `Dodge4_04_PP3_output_raster_segments`
+- Prediction rasters:
   - `Dodge4_02_PP1_output_raster`
   - `Dodge4_03_PP2_output_GI`
 - Texture statistics table: `Dodge4_06_PP4_greenmetrics`
@@ -115,7 +122,7 @@ The labeled segment polygons and combined predictor table were used to evaluate 
 **Inputs:**
 
 - Labeled segment polygons: `Dodge4_05_PP3_output_polygon_segments`
-- Segment predictor table: `Dodge4_08_PP4_output_table`
+- Segment predictor table: `Dodge4_08_PP5_output_table`
 
 All available predictor variables were retained except `Dodge4_02_PP1_output_raster_Band_4`, which represents the alpha band of the original imagery rather than a spectral measurement.
 
@@ -132,7 +139,7 @@ The labeled segments and selected predictor variables were used to train a class
 **Inputs:**
 
 - Labeled segment polygons: `Dodge4_05_PP3_output_polygon_segments`
-- Segment predictor table: `Dodge4_08_PP4_output_table`
+- Segment predictor table: `Dodge4_08_PP5_output_table`
 - Segment raster: `Dodge4_04_PP3_output_raster_segments`
 
 As in CL2, the alpha band predictor (`Dodge4_02_PP1_output_raster_Band_4`) was excluded from the predictor variables.
@@ -193,7 +200,7 @@ Under normal circumstances, users can edit the original remap table directly. Bo
 
 ### PO4 — Reclassify
 
-The classified raster was reclassified using the edited remap table to demonstrate how a detailed classification can be transformed into a map product tailored to a specific monitoring or management objective.
+The classified raster was reclassified to produce a map showing only the mapped extent of starry stonewort. Starry stonewort was assigned a new class value of 1, and all other map classes were converted to NoData.
 
 **Inputs:**
 
